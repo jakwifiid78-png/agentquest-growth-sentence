@@ -6,6 +6,7 @@ sandbox and gates /output/entry.txt.
 
 import os
 
+# Revised entry (content unchanged).
 # One sentence, no trailing newline: the badge/check-in loop is the whole idea --
 # seven daily check-ins mint a shield, the shield saves a missed day, so the
 # streak (and the next badge) is always worth coming back for.
